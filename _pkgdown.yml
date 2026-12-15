@@ -5,6 +5,10 @@ authors:
 url: https://kjhealy.github.io/nycha/
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nycha.png
+      alt: "nycha hex logo: a colour photograph of red-brick public housing towers above green trees."
   bslib:
     base_font: {google: "IBM Plex Sans"}
     heading_font: {google: "IBM Plex Sans"}
