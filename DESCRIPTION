@@ -10,7 +10,7 @@ Description: Provides spatial and tabular data on the New York City
     centers, and resident summary statistics.
 License: MIT + file LICENSE
 Depends:
-    R (>= 3.5)
+    R (>= 4.1.0)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 LazyData: true
